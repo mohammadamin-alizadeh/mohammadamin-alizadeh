@@ -1,35 +1,44 @@
-# Mohammadamin Alizadeh 🛰️
+# Mohammadamin Alizadeh
 
-MSc student in Computer Engineering (Computer Systems Architecture) at the
-Faculty of Computer Science and Engineering, Shahid Beheshti University, Tehran.
+M.Sc. student in Computer Engineering (Computer Systems Architecture) at
+Shahid Beheshti University, Tehran. My research focuses on cyber-physical
+systems, digital twins, and deterministic co-simulation, with an interest in
+building reliable and adaptive autonomous systems.
 
-I work on **co-simulation** and **digital twins** for satellite subsystems,
-in particular the attitude determination and control subsystem (ADCS).
-My thesis is a **hybrid digital twin** for a satellite ADCS: a physics-based
-MATLAB/Simulink model, coupled to a mission analysis environment and
-complemented by a data-driven layer.
+## Research interests
 
-## Featured project
+- Digital twins and model-based systems engineering
+- Cyber-physical and embedded systems
+- Co-simulation and simulation-based evaluation
+- Self-adaptive systems, edge AI, and autonomous systems
+- Reinforcement learning and reliable learning-based control
 
-### [stk-ros2-bridge](https://github.com/SBU-CPS-Lab/stk-ros2-bridge)
+## Selected research
 
-A ROS 2 bridge for Ansys/AGI STK 12.6 with lockstep and free-run
-co-simulation, a MATLAB client and ADCS digital twin, and the ACAV case
-study (does an imaging schedule that is feasible on geometry alone
-survive the attitude dynamics?). Developed at
-[SBU-CPS-Lab](https://github.com/SBU-CPS-Lab); I am its main contributor.
+For my master's thesis, I am developing a hybrid digital twin that combines
+physics-based modeling with data-driven methods. Its satellite attitude-control
+case study provides a setting for integrating and evaluating dynamic models,
+control software, and mission analysis tools.
 
-- The bridge owns scenario time and advances STK, a Simulink twin and a
-  scheduler through a per-step barrier, so repeated runs are reproducible.
-- STK computes orbit (HPOP) and sensor access from the attitude the
-  controller actually achieves.
-- Startup checks catch frame, unit and quaternion conventions that STK
-  accepts silently.
+As part of this work, I developed a
+[STK–ROS 2 co-simulation bridge](https://github.com/SBU-CPS-Lab/stk-ros2-bridge)
+at [SBU-CPS-Lab](https://github.com/SBU-CPS-Lab). The bridge coordinates STK,
+ROS 2, and MATLAB/Simulink in a reproducible lockstep simulation. My work also
+includes interface validation, fault experiments, and quantitative evaluation
+of simulation performance and control-aware scheduling.
 
-## Tools
+A paper on the bridge and its use in the mission analysis loop is under review
+at CSICC 2026.
 
-Python · MATLAB/Simulink · ROS 2 · Ansys STK · LaTeX · Git
+## Technical skills
+
+- **Programming:** Python, MATLAB, C/C++, Bash
+- **Modeling and simulation:** MATLAB/Simulink, STK, CARLA, multi-tool co-simulation
+- **Robotics and middleware:** ROS 2, ROS Toolbox for MATLAB, STK automation
+- **Machine learning:** Gaussian Process Regression; reinforcement-learning research workflows
+- **Research and tools:** experiment design, quantitative evaluation, Git/GitHub, LaTeX
 
 ## Links
 
-- Website: [mohammadamin-alizadeh.github.io](https://mohammadamin-alizadeh.github.io)
+- [Website](https://mohammadamin-alizadeh.github.io)
+- [Email](mailto:mohammadaminalizadeh1378@gmail.com)
