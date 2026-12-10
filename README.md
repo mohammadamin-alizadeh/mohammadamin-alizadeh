@@ -27,8 +27,9 @@ ROS 2, and MATLAB/Simulink in a reproducible lockstep simulation. My work also
 includes interface validation, fault experiments, and quantitative evaluation
 of simulation performance and control-aware scheduling.
 
-A paper on the bridge and its use in the mission analysis loop is under review
-at CSICC 2026.
+Our paper, “Deterministic STK to ROS 2 Bridge for Evaluating Attitude Control in the
+Mission Analysis Loop,” has been accepted for oral presentation at the 31st
+International Computer Conference (CSICC 2026).
 
 ## Technical skills
 
