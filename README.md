@@ -1,45 +1,37 @@
 # Mohammadamin Alizadeh
 
-M.Sc. student in Computer Engineering (Computer Systems Architecture) at
-Shahid Beheshti University, Tehran. My research focuses on cyber-physical
-systems, digital twins, and deterministic co-simulation, with an interest in
-building reliable and adaptive autonomous systems.
+M.Sc. student in Computer Engineering at Shahid Beheshti University, Tehran, researching simulation-based integration and mission-level evaluation for cyber-physical systems. My work combines digital twins, embedded systems, and deterministic co-simulation.
 
 ## Research interests
 
-- Digital twins and model-based systems engineering
-- Cyber-physical and embedded systems
-- Co-simulation and simulation-based evaluation
-- Self-adaptive systems, edge AI, and autonomous systems
-- Reinforcement learning and reliable learning-based control
+- Cyber-physical systems
+- Digital twins
+- Embedded systems
+- Co-simulation
 
-## Selected research
+## Research
 
-For my master's thesis, I am developing a hybrid digital twin that combines
-physics-based modeling with data-driven methods. Its satellite attitude-control
-case study provides a setting for integrating and evaluating dynamic models,
-control software, and mission analysis tools.
+My master's thesis develops a hybrid digital twin for a satellite Attitude Determination and Control Subsystem (ADCS), with a focus on simulation-based integration and mission-level evaluation.
 
-As part of this work, I developed a
-[STK–ROS 2 co-simulation bridge](https://github.com/SBU-CPS-Lab/stk-ros2-bridge)
-at [SBU-CPS-Lab](https://github.com/SBU-CPS-Lab). The bridge coordinates STK,
-ROS 2, and MATLAB/Simulink in a reproducible lockstep simulation. My work also
-includes interface validation, fault experiments, and quantitative evaluation
-of simulation performance and control-aware scheduling.
+I implemented an [open-source STK–ROS 2 co-simulation bridge](https://github.com/SBU-CPS-Lab/stk-ros2-bridge) at [SBU-CPS-Lab](https://github.com/SBU-CPS-Lab). It integrates STK 12.6, ROS 2 Humble, MATLAB/Simulink, and an ADCS scheduling component in a barrier-synchronized lockstep framework. The work includes repeatable execution, interface convention checks, runtime attitude-residual monitoring, and scenario-based evaluation.
 
-Our paper, “Deterministic STK to ROS 2 Bridge for Evaluating Attitude Control in the
-Mission Analysis Loop,” has been accepted for oral presentation at the 31st
-International Computer Conference (CSICC 2026).
+In the Attitude-Coupled Access Verification (ACAV) study, dynamics-aware scheduling improved the median target capture rate by 19.95 percentage points across 10 seeded scenarios. The mean co-simulation step took 57.7 ms, about 11 times faster than the earlier implementation.
+
+## Publication
+
+M. Alizadeh, S.-H. Attarzadeh-Niaki, and M. Sayanjali, “Deterministic STK to ROS 2 Bridge for Evaluating Attitude Control in the Mission Analysis Loop,” accepted for oral presentation at the 30th International Computer Conference (CSICC 2026), Computer Society of Iran, December 2026. [Code](https://github.com/SBU-CPS-Lab/stk-ros2-bridge).
 
 ## Technical skills
 
-- **Programming:** Python, MATLAB, C/C++, Bash
-- **Modeling and simulation:** MATLAB/Simulink, STK, CARLA, multi-tool co-simulation
-- **Robotics and middleware:** ROS 2, ROS Toolbox for MATLAB, STK automation
-- **Machine learning:** Gaussian Process Regression; reinforcement-learning research workflows
-- **Research and tools:** experiment design, quantitative evaluation, Git/GitHub, LaTeX
+- **Programming:** Python (rclpy), MATLAB
+- **Modeling and simulation:** MATLAB/Simulink, STK 12.6, multi-tool co-simulation
+- **Robotics and system integration:** ROS 2 Humble, ROS 2 topics and services, STK Object Model (COM), STK Connect
+- **Development tools:** Git, GitHub, LaTeX
+- **Research methods:** co-simulation design, scenario-based experimentation, interface validation, performance profiling, quantitative evaluation
 
 ## Links
 
 - [Website](https://mohammadamin-alizadeh.github.io)
+- [Google Scholar](https://scholar.google.com/citations?user=efOx-xwAAAAJ&hl=en)
+- [ORCID](https://orcid.org/0009-0007-2694-2409)
 - [Email](mailto:mohammadaminalizadeh1378@gmail.com)
